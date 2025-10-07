@@ -1,0 +1,102 @@
+{
+  "personal_info": {
+    "name": "Chethana Marasinghe",
+    "phone": "+94 71 882 4836",
+    "email": "marasinghes850@gmail.com",
+    "address": "“Thurusewana”, Karandupana, Molagoda, Kegalle",
+    "linkedin": "https://www.linkedin.com/in/chethana-marasinghe-8ab5a6311",
+    "github": "https://github.com/ChethanaMarasinghe",
+    "behance": "https://www.behance.net/smarasinghe",
+    "summary": "Motivated and detail-oriented undergraduate with experience in real-world projects and proven leadership in tech communities. Skilled in team collaboration, problem-solving, and innovation, with a strong record of hackathon participation and event organization. Eager to apply abilities in a professional environment while continuing to learn and grow."
+  },
+  "education": [
+    {
+      "degree": "BSc (Hons) in Computer Science and Technology (Reading)",
+      "institution": "Uva Wellassa University of Sri Lanka",
+      "start": "2022",
+      "end": "Present",
+      "gpa": "3.74"
+    },
+    {
+      "degree": "DiTEC Assured Diploma in Information Technology",
+      "institution": "ESOFT Metro College",
+      "start": "2020 July",
+      "end": "2021 Feb"
+    },
+    {
+      "degree": "G.C.E Advanced Level Examination (Bio Science)",
+      "institution": "Kegalu Balika Vidyalaya - Kegalle",
+      "end": "2020"
+    }
+  ],
+  "projects": [
+    {
+      "title": "CoralStay Hotel & Reef Tour Booking System",
+      "description": "Web app for seamless hotel and reef tour booking with React frontend, Express.js backend, AI chatbot, availability tracking, and automated invoicing.",
+      "technologies": ["MERN Stack", "JWT", "OpenAI API", "Tailwind", "Nodemailer"]
+    },
+    {
+      "title": "AI Chatbot for CoralStay",
+      "description": "Custom AI chatbot for real-time personalized assistance in bookings. Built with React frontend, Node.js/Express backend, OpenAI integration, and MongoDB persistence.",
+      "technologies": ["React", "Node.js", "Express", "MongoDB", "OpenAI API"]
+    },
+    {
+      "title": "Landmark-Based Augmented Reality Navigation System",
+      "description": "AR solution for campus navigation using AR.js, Three.js, QR codes, and WebXR/WebGL.",
+      "technologies": ["AR.js", "Three.js", "WebXR", "WebGL", "JavaScript", "HTML5", "CSS3"]
+    },
+    {
+      "title": "Online Healthcare Platform",
+      "description": "Healthcare web application for appointments, records, and remote doctor connections with secure backend.",
+      "technologies": ["HTML", "CSS", "Bootstrap", "JavaScript", "PHP", "MySQL"]
+    },
+    {
+      "title": "Book Review Platform",
+      "description": "Web app for book enthusiasts with Next.js UI, Django REST backend, PostgreSQL, and JWT authentication.",
+      "technologies": ["Django", "DRF", "PostgreSQL", "Next.js", "TypeScript", "Tailwind CSS", "JWT"]
+    },
+    {
+      "title": "Online Course Registration System",
+      "description": "Web app for course registration and management with JSP-based frontend and MySQL backend.",
+      "technologies": ["JSP", "Servlet", "MySQL", "Session Authentication"]
+    }
+  ],
+  "ui_ux_projects": [
+    "Book Review Web App UI (Figma)",
+    "Weather Forecasting Web App UI (Figma)",
+    "TBD READS Book Review System UI Design (Behance)"
+  ],
+  "technical_skills": {
+    "backend": ["J2EE", "Express (Node.js)", "PHP", "JavaScript", "C/C++"],
+    "frontend": ["React", "Tailwind CSS", "TypeScript", "HTML/CSS", "Bootstrap"],
+    "databases": ["MySQL", "MongoDB", "PostgreSQL"],
+    "other": ["GitHub", "Postman", "JWT Authentication"],
+    "ai_tools": ["OpenAI API"]
+  },
+  "achievements": [
+    "Python for Beginners course by the University of Moratuwa - Open Learning Platform",
+    "Selected for the Dean’s List – 2nd Year 1st & 2nd Semester"
+  ],
+  "volunteering_extracurricular": [
+    "Organization Committee Member - Uva Extreme Hackathon (with IEEE)",
+    "Secretary Team Member - INSL Uva 24 Provincial Programs",
+    "Publicity Lead - Women in FOSS (WiF), Uva Wellassa University",
+    "Participant - Inter University Hackathon 2022",
+    "Participant - Uva Extreme Hackathon 2024"
+  ],
+  "references": [
+    {
+      "name": "Ms. Ayesha Chathurangi",
+      "role": "Lecturer (Probationary)",
+      "organization": "Department of Computer Science and Informatics, Faculty of Applied Sciences, Uva Wellassa University",
+      "email": "kaachathu@gmail.com / ayesha.c@uwu.ac.lk",
+      "phone": "+94 77 408 6621"
+    },
+    {
+      "name": "Dr. Vihara Jayakody",
+      "role": "Lecturer",
+      "organization": "Department of Computer Science and Informatics, Faculty of Applied Sciences, Uva Wellassa University",
+      "email": "vihara@uwu.ac.lk"
+    }
+  ]
+}
